@@ -3,16 +3,17 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `roshan`, `cherish`, `suyog`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Name` → `cherish`  
+  - Discussion Lead: `Name` → `roshan`  
+  - Scribe & Synthesiser: `Name` → `suyog`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
-- **One-sentence summary:**  
-- **Key context & facts (bullet points):**
+- **Case title:** `CASE-4`megastore operates a large automated warehouse using autono0mus mobile robots (AMRC).THESE ROBOTS through warehouse aisles ,pick items and transport goods .Recently ,one robots malfunction and  stopped  only one meter away from a human worker. Fortunately , nobody was injuried
+- 
+- **One-sentence summary:**  Mega store must balance warehouse productivity with employee safety amd responsibility use of atonomous  robots.
+- **Key context & facts (bullet points):** Recently, a near‑miss incident occurred when an AMR malfunctioned, accelerating unexpectedly and stopping within one metre of a human worker. No one was harmed, but the safety officer filed a report noting that this was the third malfunction in two months.
   - 
   - 
 
